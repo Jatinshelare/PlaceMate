@@ -5,5 +5,5 @@ Made by : Jatin shelare
 
 
 Html and bootstarap made by: \
-Jay deshmukh  \
+Jai deshmukh  \
 Trisha Yadav
